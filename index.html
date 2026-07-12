@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+<link rel="stylesheet" href="style.css">
+<title>webdesign for fly with us</title>
+</head>
+<body>
+    
+    <nav>
+        <div class="nav__header">
+        <div class="nav__logo">
+        <a href="#" class='logo'>flywings</a>
+ </div>
+    <div class="nav__menu__btn" id="menu-btn">
+        <i class="ri-menu-line"></i>
+    </div>
+    <ul class="nav__links" id="nav__link">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#booking">booking</a></li>
+        <li><a href="#payments">payment</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#">BOOK TRIP</a></li>
+    </ul>
+<div class="nav__btns">
+    <button class="btn">BOOK TRIP</button>
+</div>
+</div>
+</nav>
+     
+    <header id="home">
+        <div class="header__container">
+            <div class="header__content">
+                <p>ELEVATE YOUR TRAVEL</p>
+                <h1>Experience the magic of flight</h1>
+                <div class="header__flotbar">
+                    <button class="btn">book a trip  now</button>
+                    <a href="#">
+    <span><i class="ri-play-fill"></i></span>
+</a>
+                </div>
+            </div>
+        </div>
+        <div class="header__image">
+            <img src="jetski.jfif" alt="header" />
+        </div>
+</header>
+ <section class="section__container destination__container" id="destination">
+    <h2 class="section__header">popular destination</h2>
+    <p class="section__description">
+        discover the most loved destionation around the globe
+    </p>
+    <div class="destination__grid">
+        <div class="destination__card">
+            <img src="destination.jfif" alt="destination">
+            <div class="destination__card__details">
+                <div>
+                    <h4>traditional and futurism</h4>
+                    <p>wmombasa islands</p>
+                </div>
+                <div class="destination__rating">
+                    <span><i class="ri-star-fill"></i></span>
+                    4.7
+                </div>
+            </div>
+        </div>
+
+        <div class="destination__card">
+            <img src="destination 2.jfif" alt="destination">
+            <div class="destination__card__details">
+                <div>
+                    <h4>the colourfull city</h4>
+                    <p>highland regions</p>
+                </div>
+                <div class="destination__rating">
+                    <span><i class="ri-star-fill"></i></span>
+                    4.5
+                </div>
+            </div>
+        </div>
+        <div class="destination__card">
+            <img src="destination 3.jfif" alt="destination">
+            <div class="destination__card__details">
+                <div>
+                    <h4>islands of the gods</h4>
+                    <p>coastlines region</p>
+                </div>
+                <div class="destination__rating">
+                    <span><i class="ri-star-fill"></i></span>
+                    4.8
+                </div>
+            </div>
+        </div>
+    </div>
+ </section>
+ <section class="section__container about__container" id="about">
+
+    <h2 class="section__header">About FlyWings</h2>
+
+    <p class="section__description">
+        Your trusted travel partner for unforgettable journeys.
+    </p>
+
+    <div class="about__content">
+
+        <div class="about__image">
+            <img src="asset header.jfif" alt="About FlyWings">
+        </div>
+
+        <div class="about__text">
+            <h3>Travel With Confidence</h3>
+
+            <p>
+                FlyWings is committed to providing safe, affordable and
+                convenient flight booking services for travelers around the
+                world. Whether you're travelling for business, vacation or
+                adventure, we make booking flights simple and stress-free.
+            </p>
+
+            <p>
+                Our experienced team ensures every customer enjoys excellent
+                service, competitive prices and a memorable travel experience.
+            </p>
+
+            <button class="btn" id="learnMoreBtn">Learn More</button>
+           
+
+        </div>
+
+    </div>
+    
+
+</section>
+<section class="section__container booking__container" id="booking">
+    
+    <h2 class="section__header">Book Your Flight</h2>
+    <p class="section__description">
+        Search and book your next journey in just a few clicks.
+    </p>
+
+   <div class="booking__form">
+
+    <div class="input__group">
+        <label for="from">From</label>
+        <input type="text" id="from" name="from" placeholder="Nairobi (NBO)">
+    </div>
+
+    <div class="input__group">
+        <label for="to">To</label>
+        <input type="text" id="to" name="to" placeholder="Mombasa (MBA)">
+    </div>
+
+    <div class="input__group">
+        <label for="departure-date">Departure Date</label>
+        <input type="date" id="departure-date" name="departure-date">
+    </div>
+
+    <div class="input__group">
+        <label for="return-date">Return Date</label>
+        <input type="date" id="return-date" name="return-date">
+    </div>
+
+    <div class="input__group">
+        <label for="passengers">Passengers</label>
+        <select id="passengers" name="passengers">
+            <option>1 Passenger</option>
+            <option>2 Passengers</option>
+            <option>3 Passengers</option>
+            <option>4 Passengers</option>
+        </select>
+    </div>
+
+    <div class="input__group">
+        <label for="class">Class</label>
+        <select id="class" name="class">
+            <option>Economy</option>
+            <option>Premium Economy</option>
+            <option>Business</option>
+            <option>First Class</option>
+        </select>
+    </div>
+
+    <button class="btn booking__btn">
+        Search Flights
+    </button>
+
+</div>
+<form class="contact__form">
+
+    <label for="full-name" class="sr-only">Full Name</label>
+    <input type="text" id="full-name" name="full-name" placeholder="Full Name">
+
+    <label for="email" class="sr-only">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="Email Address">
+
+    <label for="message" class="sr-only">Your Message</label>
+    <textarea rows="5" id="message" name="message" placeholder="Your Message"></textarea>
+
+    <button class="btn">
+        Send Message
+    </button>
+
+</form>
+</section>
+    <section class="section__container payment__container" id="payments">
+
+    <h2 class="section__header">Payment Options</h2>
+
+    <p class="section__description">
+        Secure and flexible payment methods for your booking.
+    </p>
+
+    <div class="payment__cards">
+
+        <div class="payment__card">
+            <i class="ri-bank-card-fill"></i>
+            <h4>Credit / Debit Card</h4>
+            <p>Visa, Mastercard and American Express accepted.</p>
+        </div>
+
+        <div class="payment__card">
+            <i class="ri-smartphone-fill"></i>
+            <h4>M-Pesa</h4>
+            <p>Pay quickly using M-Pesa.</p>
+        </div>
+
+        <div class="payment__card">
+            <i class="ri-secure-payment-fill"></i>
+            <h4>PayPal</h4>
+            <p>Fast and secure online payments.</p>
+        </div>
+
+    </div>
+
+    <button class="btn">Proceed to Payment</button>
+
+</section>
+<section class="section__container contact__container" id="contact">
+
+    <h2 class="section__header">Contact Us</h2>
+
+    <p class="section__description">
+        We'd love to hear from you.
+    </p>
+
+    <div class="contact__content">
+
+        <div class="contact__info">
+
+            <h3>Get In Touch</h3>
+
+            <p><i class="ri-map-pin-line"></i> Nairobi, Kenya</p>
+
+            <p><i class="ri-phone-line"></i> +254 700 123 456</p>
+
+            <p><i class="ri-mail-line"></i> info@flywings.com</p>
+
+        </div>
+
+        <form class="contact__form">
+
+            <input type="text" placeholder="Full Name">
+
+            <input type="email" placeholder="Email Address">
+
+            <textarea rows="5" placeholder="Your Message"></textarea>
+
+            <button class="btn">
+                Send Message
+            </button>
+
+        </form>
+  </div>
+
+
+
+</section>
+<footer class="footer">
+
+    <div class="section__container footer__container">
+
+        <div class="footer__col">
+
+            <h3>FlyWings</h3>
+
+            <p>
+                Making travel simple, affordable and unforgettable.
+            </p>
+
+        </div>
+
+        <div class="footer__col">
+
+            <h4>Quick Links</h4>
+
+            <a href="#home">Home</a>
+            <a href="#booking">Booking</a>
+            <a href="#payments">Payments</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <div class="footer__col">
+
+            <h4>Follow Us</h4>
+
+            <div class="footer__socials">
+
+                <a href="#"><i class="ri-facebook-fill"></i></a>
+
+                <a href="#"><i class="ri-instagram-line"></i></a>
+
+                <a href="#"><i class="ri-twitter-x-line"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer__bar">
+        © 2026 FlyWings. All Rights Reserved.
+    </div>
+
+</footer>
+<div class="modal" id="aboutModal">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content">
+        <button class="modal__close" id="modalClose">
+            <i class="ri-close-line"></i>
+        </button>
+
+        <h3>Our Story</h3>
+        <p>
+            FlyWings was founded in 2015 by a small team of travel enthusiasts
+            who believed booking a flight shouldn't be complicated or
+            expensive. What started as a two-person operation in Nairobi has
+            grown into a trusted booking platform serving travelers across
+            East Africa and beyond.
+        </p>
+
+        <div class="modal__grid">
+            <div class="modal__stat">
+                <h4>Founded</h4>
+                <p>2015</p>
+            </div>
+            <div class="modal__stat">
+                <h4>Founders</h4>
+                <p>Chelsea nyambane  & David Otieno</p>
+            </div>
+            <div class="modal__stat">
+                <h4>Headquarters</h4>
+                <p>Nairobi, Kenya</p>
+            </div>
+            <div class="modal__stat">
+                <h4>Trips Booked</h4>
+                <p>500,000+</p>
+            </div>
+        </div>
+
+        <p>
+            Our mission is simple: make air travel accessible, transparent
+            and stress-free for everyone, whether you're flying for
+            business, a family vacation, or your very first trip abroad.
+        </p>
+    </div>
+</div>
+
+ <script src="https://unpkg.com/scrollreveal"></script>
+     <script src="main.js"></script>
+</body>
+</html>
